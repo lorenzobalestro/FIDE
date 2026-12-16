@@ -1,0 +1,66 @@
+# Midia e dados pessoais ficam so no PC de cada um
+*.mp4
+*.mov
+*.mp3
+*.m4a
+*.wav
+*.jpg
+*.jpeg
+*.webp
+*.heic
+*.zip
+*.otf
+*.ttf
+_sistema/fontes/*
+
+# Estado do app (cada PC tem o seu)
+_sistema/estudio/dados.json
+_sistema/estudio/chat.json
+_sistema/estudio/postados_pendentes*
+_sistema/agendamentos.json
+_sistema/automacoes.json
+*.log
+*.txt
+!**/legenda do post.txt
+
+__pycache__/
+node_modules/
+.hyperframes/
+_sistema/ferramentas/celular_tela/
+
+# Estado dos bots/agendador (cada PC tem o seu)
+_sistema/bot_dm/estado.json
+_sistema/bot_dm/reel_teste.txt
+_sistema/agendador/plano.json
+_sistema/agendador/ui.xml
+_sistema/estudio/duracoes_cache.json
+_sistema/estudio/postados_pendentes*
+_sistema/views.json
+chats/
+_sistema/bot_dm/interacoes.json
+_sistema/bot_dm/interacoes.tmp
+_sistema/estudio/ugc.json
+_sistema/bot_dm/auto_*.png
+
+# Bot do TikTok (cada PC tem o seu)
+_sistema/tiktok/config.json
+_sistema/tiktok/estado.json
+
+# Contas (nomes, ids do Business Suite, horarios): so no PC, nunca no git
+_sistema/contas.json
+_sistema/agendador/*-SKILL.md
+_sistema/agendador/prompt_nova_conta.md
+
+# Aba Agendar do app (cada PC tem o seu)
+_sistema/agendador/horarios.json
+_sistema/agendador/bs_ids.json
+_sistema/agendador/plano_app.json
+_sistema/agendador/plano_previa.json
+_sistema/agendador/agendar_app_status.json*
+_sistema/agendador/plano_*.json
+
+# Bot do Instagram (cada PC tem o seu)
+_sistema/instagram/config.json
+_sistema/instagram/estado.json
+_sistema/instagram/*.bak*
+_sistema/legendas.json
